@@ -1,0 +1,72 @@
+{
+  "category:8": "misc",
+  "cooldown:3": -1,
+  "id:10": {
+    "tradeGroupIDHigh:4": -3160885288135866085,
+    "tradeGroupIDLow:4": -4995899604750130673
+  },
+  "maxTrades:3": -1,
+  "requirements:9": [],
+  "trades:9": [
+    {
+      "displayItem:10": {
+        "Count:3": 1,
+        "Damage:2": 0,
+        "OreDict:8": "",
+        "id:8": "vendingmachine:placeholder"
+      },
+      "fromItems:9": [
+        {
+          "Count:3": 600,
+          "Damage:2": 10023,
+          "OreDict:8": "",
+          "id:8": "bartworks:gt.bwMetaGeneratedgem"
+        }
+      ],
+      "toItems:9": [
+        {
+          "Count:3": 1,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "randommod:random_box"
+        }
+      ]
+    }
+  ]
+},
+{
+  "category:8": "misc",
+  "cooldown:3": -1,
+  "id:10": {
+    "tradeGroupIDHigh:4": -1880942818734683193,
+    "tradeGroupIDLow:4": -9102327530137888005
+  },
+  "maxTrades:3": -1,
+  "requirements:9": [],
+  "trades:9": [
+    {
+      "displayItem:10": {
+        "Count:3": 1,
+        "Damage:2": 0,
+        "OreDict:8": "",
+        "id:8": "vendingmachine:placeholder"
+      },
+      "fromItems:9": [
+        {
+          "Count:3": 6000,
+          "Damage:2": 10023,
+          "OreDict:8": "",
+          "id:8": "bartworks:gt.bwMetaGeneratedgem"
+        }
+      ],
+      "toItems:9": [
+        {
+          "Count:3": 10,
+          "Damage:2": 0,
+          "OreDict:8": "",
+          "id:8": "randommod:random_box"
+        }
+      ]
+    }
+  ]
+}
